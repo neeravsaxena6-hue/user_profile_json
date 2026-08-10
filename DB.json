@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "amol",
+        "age": 20,
+        "city": "goa"
+    },
+    {
+        "id": 3,
+        "name": "Ankkita Sharma",
+        "age": 30,
+        "city": "London"
+    },
+    {
+        "id": 4,
+        "name": "amol",
+        "age": 20,
+        "city": "goa"
+    },
+    {
+        "id": 6,
+        "name": "string",
+        "age": 70,
+        "city": "string"
+    },
+    {
+        "id": 11,
+        "name": "ninja",
+        "age": 40,
+        "city": "Nagpur"
+    },
+    {
+        "id": 11,
+        "name": "ninja",
+        "age": 40,
+        "city": "Nagpur"
+    },
+    {
+        "id": 13,
+        "name": "miki",
+        "age": 0,
+        "city": "chalsey"
+    },
+    {
+        "id": 14,
+        "name": "Pram",
+        "age": 79,
+        "city": "raipur"
+    },
+    {
+        "id": 14,
+        "name": "Pram",
+        "age": 79,
+        "city": "raipur"
+    }
+]
